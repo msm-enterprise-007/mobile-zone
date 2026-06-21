@@ -1,0 +1,122 @@
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+/* Header */
+
+body.dark header {
+    background: #111827;
+    box-shadow: 0 5px 30px rgba(0,0,0,.3);
+}
+
+body.dark .logo {
+    color: #ffffff;
+}
+
+body.dark .navbar a {
+    color: #f8fafc;
+}
+
+body.dark #theme-btn {
+    background: #1e293b;
+    color: #facc15;
+}
+
+body.dark #menu-btn {
+    color: #ffffff;
+}
+
+/* Hero */
+
+body.dark .hero {
+    background:
+        linear-gradient(
+            to bottom,
+            #111827,
+            #0f172a
+        );
+}
+
+body.dark .hero p {
+    color: #cbd5e1;
+}
+
+/* Sections */
+
+body.dark .features,
+body.dark .testimonials {
+    background: #111827;
+}
+
+/* Cards */
+
+body.dark .feature-card,
+body.dark .product-card,
+body.dark .why-card,
+body.dark .testimonial,
+body.dark .stats div {
+    background: #1e293b;
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.3);
+}
+
+body.dark .feature-card h3,
+body.dark .product-card h3,
+body.dark .why-card h3,
+body.dark .testimonial h3,
+body.dark .stats h3,
+body.dark .about-content h2,
+body.dark .contact-info h2,
+body.dark .section-title h2 {
+    color: #ffffff;
+}
+
+body.dark .product-card p,
+body.dark .testimonial p,
+body.dark .stats p,
+body.dark .about-content p,
+body.dark .contact-info p {
+    color: #cbd5e1;
+}
+
+/* About */
+
+body.dark .about-image img {
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.3);
+}
+
+/* Contact */
+
+body.dark .contact-item {
+    color: #f8fafc;
+}
+
+body.dark .contact-item i {
+    background: #0f172a;
+}
+
+/* Mobile menu */
+
+body.dark .navbar {
+    background: #111827;
+}
+
+/* Footer */
+
+body.dark footer {
+    background: #020617;
+}
+
+body.dark .footer-socials a {
+    background: #1e293b;
+}
+
+body.dark .footer-socials a:hover {
+    background: #2563eb;
+}
